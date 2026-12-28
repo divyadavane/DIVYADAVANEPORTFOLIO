@@ -6,15 +6,12 @@ import Skills from "@/components/Skills";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import Footer from "@/components/Footer";
-import ScrollProgress from "@/components/ScrollProgress";
 import { Internships } from "@/components/Internships";
 import { motion } from "framer-motion";
 
 export default function Home() {
   return (
     <div className="relative scroll-smooth">
-      <ScrollProgress />
-      
       {/* Global Entry Animation for the entire page */}
       <motion.div
         initial={{ opacity: 0 }}
