@@ -115,9 +115,9 @@ def build_pdf():
     
     contact_text = (
         "Mumbai – 400067 &nbsp;|&nbsp; +91-9637775648 &nbsp;|&nbsp; "
-        "<a href='mailto:divyadavane0@gmail.com' color='#111111'><u>divyadavane0@gmail.com</u></a> &nbsp;|&nbsp; "
-        "<a href='https://github.com/divyadavane' color='#111111'><u>github.com/divyadavane</u></a> &nbsp;|&nbsp; "
-        "<a href='https://linkedin.com/in/Divya-Davane' color='#111111'><u>linkedin.com/in/Divya-Davane</u></a>"
+        "<a href='mailto:divyadavane0@gmail.com' color='#111111'>divyadavane0@gmail.com</a> &nbsp;|&nbsp; "
+        "<a href='https://github.com/divyadavane' color='#111111'>github.com/divyadavane</a> &nbsp;|&nbsp; "
+        "<a href='https://linkedin.com/in/Divya-Davane' color='#111111'>linkedin.com/in/Divya-Davane</a>"
     )
     story.append(Paragraph(contact_text, contact_style))
     story.append(Spacer(1, 4))
@@ -129,11 +129,10 @@ def build_pdf():
     # 1. Professional Summary
     add_section_header("Professional Summary")
     summary_text = (
-        "Results-oriented Software Engineering undergraduate (CGPA 9.1/10) with 3 industry internships spanning "
-        "full-stack development, machine learning, and data analytics. Built and shipped full-stack web applications "
-        "featuring AI-driven natural language interfaces, real-time dashboards, and scalable REST APIs. Reduced monthly "
-        "reporting time by 40% at Godrej Industries via workflow automation. Proficient in JavaScript/TypeScript, React, "
-        "Next.js, Python, and Microsoft Azure; targeting an entry-level Software Engineer role to build reliable, production-ready products."
+        "Results-oriented Software Engineering undergraduate (CGPA 9.5/10) with experience in software engineering, "
+        "data analytics and machine learning. Built Flutter apps and full-stack web applications with API and payment "
+        "integrations. Proficient in JavaScript/TypeScript, React, Next.js, Flutter, Python and Microsoft Azure; "
+        "focused on building reliable, production-ready products."
     )
     story.append(Paragraph(summary_text, body_style))
     story.append(Spacer(1, 4))
@@ -143,11 +142,11 @@ def build_pdf():
     edu_table_data = [
         [
             Paragraph("<b>Vidyavardhini’s College of Engineering and Technology, University of Mumbai</b>", left_title_style),
-            Paragraph("<b>2024 – Present</b>", right_date_style)
+            Paragraph("<b>2023 – Present</b>", right_date_style)
         ],
         [
             Paragraph("<i>Bachelor of Engineering – Artificial Intelligence and Data Science</i>", sub_left_style),
-            Paragraph("<i>CGPA: 9.1 / 10</i>", sub_right_style)
+            Paragraph("<i>CGPA: 9.5 / 10</i>", sub_right_style)
         ]
     ]
     t = Table(edu_table_data, colWidths=[395, 153])
@@ -162,13 +161,13 @@ def build_pdf():
     story.append(Paragraph("&bull; <b>Coursework:</b> Data Structures & Algorithms, DBMS, Deep Learning, Big Data Analytics, Data Warehousing, IoT", bullet_style))
     story.append(Spacer(1, 4))
 
-    # 3. Internship Experience
-    add_section_header("Internship Experience")
+    # 3. Experience
+    add_section_header("Experience")
     
-    # ML Intern
+    # Software Engineer
     exp1_data = [
-        [Paragraph("<b>Machine Learning Intern</b>", left_title_style), Paragraph("<b>Apr 2026 – Jun 2026</b>", right_date_style)],
-        [Paragraph("<i>Pratinik Infotech</i>", sub_left_style), Paragraph("", sub_right_style)]
+        [Paragraph("<b>Software Engineer</b>", left_title_style), Paragraph("<b>Apr 2025 – 2026</b>", right_date_style)],
+        [Paragraph("<i>Shah Technologies Pvt. Ltd.</i>", sub_left_style), Paragraph("", sub_right_style)]
     ]
     t1 = Table(exp1_data, colWidths=[395, 153])
     t1.setStyle(TableStyle([
@@ -179,14 +178,14 @@ def build_pdf():
         ('TOPPADDING', (0,0), (-1,-1), 0),
     ]))
     story.append(t1)
-    story.append(Paragraph("&bull; Developed and evaluated machine learning models using Python, Scikit-learn, and data preprocessing techniques to solve real-world problems.", bullet_style))
-    story.append(Paragraph("&bull; Collaborated with the team to analyze datasets, optimize model performance, and document technical outcomes.", bullet_style))
+    story.append(Paragraph("&bull; Built Flutter applications and software tailored to client requirements.", bullet_style))
+    story.append(Paragraph("&bull; Managed and integrated APIs, including handling live Razorpay payment integration.", bullet_style))
     story.append(Spacer(1, 2))
 
-    # SWE Intern
+    # Data Analyst
     exp2_data = [
-        [Paragraph("<b>Software Engineer Intern</b>", left_title_style), Paragraph("<b>Feb 2026 – Apr 2026</b>", right_date_style)],
-        [Paragraph("<i>Labmentix Private Limited</i>", sub_left_style), Paragraph("", sub_right_style)]
+        [Paragraph("<b>Data Analyst</b>", left_title_style), Paragraph("<b>Sep 2024 – 2025</b>", right_date_style)],
+        [Paragraph("<i>Godrej Industries Ltd., Mumbai, India</i>", sub_left_style), Paragraph("", sub_right_style)]
     ]
     t2 = Table(exp2_data, colWidths=[395, 153])
     t2.setStyle(TableStyle([
@@ -197,14 +196,15 @@ def build_pdf():
         ('TOPPADDING', (0,0), (-1,-1), 0),
     ]))
     story.append(t2)
-    story.append(Paragraph("&bull; Developed and maintained software applications by implementing scalable features, debugging code, and optimizing performance.", bullet_style))
-    story.append(Paragraph("&bull; Collaborated in Agile teams using Git and modern development practices to deliver high-quality solutions.", bullet_style))
+    story.append(Paragraph("&bull; Analyzed large-scale sales and supply-chain records using Python (Pandas, NumPy) and SQL, surfacing insights that guided 3 strategic decisions for senior leadership.", bullet_style))
+    story.append(Paragraph("&bull; Developed 5+ Power BI dashboards monitoring KPIs—revenue, inventory turnover, and regional sales—reducing stakeholder reporting time by 30%.", bullet_style))
+    story.append(Paragraph("&bull; Built and scheduled ETL workflows that eliminated ~40% of manual data-cleaning work, shortening the monthly reporting cycle from 5 days to 3.", bullet_style))
     story.append(Spacer(1, 2))
 
-    # Data Analytics Intern
+    # ML Intern
     exp3_data = [
-        [Paragraph("<b>Data Analytics Intern</b>", left_title_style), Paragraph("<b>Jan 2025 – Mar 2025</b>", right_date_style)],
-        [Paragraph("<i>Godrej Industries Ltd., Mumbai, India</i>", sub_left_style), Paragraph("", sub_right_style)]
+        [Paragraph("<b>Machine Learning Intern</b>", left_title_style), Paragraph("<b>6 Months</b>", right_date_style)],
+        [Paragraph("<i>Pratinik Infotech</i>", sub_left_style), Paragraph("", sub_right_style)]
     ]
     t3 = Table(exp3_data, colWidths=[395, 153])
     t3.setStyle(TableStyle([
@@ -215,9 +215,8 @@ def build_pdf():
         ('TOPPADDING', (0,0), (-1,-1), 0),
     ]))
     story.append(t3)
-    story.append(Paragraph("&bull; Analyzed large-scale sales and supply-chain records using Python (Pandas, NumPy) and SQL, surfacing insights that guided 3 strategic decisions for senior leadership.", bullet_style))
-    story.append(Paragraph("&bull; Developed 5+ Power BI dashboards monitoring KPIs—revenue, inventory turnover, and regional sales—reducing stakeholder reporting time by 30%.", bullet_style))
-    story.append(Paragraph("&bull; Built and scheduled ETL workflows that eliminated ~40% of manual data-cleaning work, shortening the monthly reporting cycle from 5 days to 3.", bullet_style))
+    story.append(Paragraph("&bull; Developed and evaluated machine learning models using Python, Scikit-learn, and data preprocessing techniques to solve real-world problems.", bullet_style))
+    story.append(Paragraph("&bull; Collaborated with the team to analyze datasets, optimize model performance, and document technical outcomes.", bullet_style))
     story.append(Spacer(1, 4))
 
     # 4. Projects
@@ -225,17 +224,17 @@ def build_pdf():
     
     proj1 = "<b>Aperio – AI-Powered Recycling Traceability Platform</b> — <i>Next.js, TypeScript, AI/LLM Integration</i>"
     story.append(Paragraph(proj1, left_title_style))
-    story.append(Paragraph("&bull; Built a full-stack traceability platform that converts natural-language entries into structured supply-chain data; delivered real-time dashboards, lifecycle visualizations, and automated carbon-impact analytics across a 7-stage recycling pipeline.", bullet_style))
+    story.append(Paragraph("&bull; Built a full-stack traceability platform that converts natural-language entries into structured supply-chain data; delivered real-time dashboards, lifecycle visualizations and automated carbon-impact analytics across a 7-stage recycling pipeline.", bullet_style))
     story.append(Spacer(1, 1.5))
 
     proj2 = "<b>Chronos – Startup Team Operating System</b> — <i>Next.js, Full-Stack, AI Integration</i>"
     story.append(Paragraph(proj2, left_title_style))
-    story.append(Paragraph("&bull; Developed an all-in-one workspace unifying task management, documentation, and team communication with integrated AI assistance for early-stage startup teams.", bullet_style))
+    story.append(Paragraph("&bull; Developed an all-in-one workspace unifying task management, documentation and team communication with integrated AI assistance for early-stage startup teams.", bullet_style))
     story.append(Spacer(1, 1.5))
 
     proj3 = "<b>Artificial Consciousness Simulator</b> — <i>Next.js, Interactive Data Visualization</i>"
     story.append(Paragraph(proj3, left_title_style))
-    story.append(Paragraph("&bull; Built an interactive learning platform simulating multiple AI-consciousness theories (GWT, IIT, Predictive Processing) with adjustable-parameter model comparisons, quizzes, and analytics dashboards.", bullet_style))
+    story.append(Paragraph("&bull; Built an interactive learning platform simulating multiple AI-consciousness theories (GWT, IIT, Predictive Processing) with adjustable-parameter model comparisons, quizzes and analytics dashboards.", bullet_style))
     story.append(Spacer(1, 1.5))
 
     proj4 = "<b>DVH Travel Planner</b> — <i>React Native, Flutter, JavaScript, Dart</i>"
@@ -270,8 +269,8 @@ def build_pdf():
 
     # 6. Awards, Activities & Languages
     add_section_header("Awards, Activities & Languages")
-    story.append(Paragraph("&bull; <b>2nd Place</b> – Oscillations National Paper Presentation, India — NeuroRender: Rendering Thoughts into Images (Apr 2025)", bullet_style))
     story.append(Paragraph("&bull; <b>Winner</b> – Oscillations National Technical Research Paper Presentation, India (2026)", bullet_style))
+    story.append(Paragraph("&bull; <b>2nd Place</b> – Oscillations National Paper Presentation, India — NeuroRender: Rendering Thoughts into Images (Apr 2025)", bullet_style))
     story.append(Paragraph("&bull; <b>Creative Head</b> – VCET National Students Data Corps (Jun 2024 – Present)", bullet_style))
     story.append(Paragraph("&bull; <b>Languages:</b> English (Professional), Hindi (Professional), Marathi (Professional), French (Beginner)", bullet_style))
 

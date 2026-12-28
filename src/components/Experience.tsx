@@ -198,7 +198,7 @@ export default function Experience() {
                       </p>
                       <div className="flex items-baseline gap-3">
                         <span className="text-5xl md:text-6xl font-black text-white drop-shadow-lg">
-                          9.1
+                          9.5
                         </span>
                         <span className="text-lg md:text-xl font-bold text-slate-500 uppercase tracking-widest">
                           CGPA

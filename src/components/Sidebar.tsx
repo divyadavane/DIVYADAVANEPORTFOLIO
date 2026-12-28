@@ -91,7 +91,7 @@ const navApps = [
 export default function Sidebar() {
   const handleAppClick = (appId: string) => {
     if (appId === "resume") {
-      window.open("/resume.pdf", "_blank");
+      window.open("/resume.pdf", "_blank", "noopener,noreferrer");
       return;
     }
     const app = navApps.find(a => a.id === appId);
