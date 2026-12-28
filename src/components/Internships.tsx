@@ -58,6 +58,22 @@ const internships = [
     color: "#0f0f1b",
     rotation: "rotate-1",
   },
+  {
+    id: "novastack",
+    title: "AI & Full-Stack Intern",
+    company: "NovaStack Technologies",
+    location: "Remote",
+    date: "3 Months",
+    icon: Code2,
+    image:
+      "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2832&auto=format&fit=crop",
+    description: [
+      "Built responsive web interfaces and REST API integrations using Next.js, TypeScript, and Node.js.",
+      "Integrated LLM-powered automation workflows and optimized backend response times across core endpoints.",
+    ],
+    color: "#141424",
+    rotation: "-rotate-1",
+  },
 ];
 
 export const Internships = () => {
