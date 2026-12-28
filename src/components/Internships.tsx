@@ -12,18 +12,33 @@ import { motion } from "framer-motion";
 
 const internships = [
   {
+    id: "shah-technologies",
+    title: "Software Engineer",
+    company: "Shah Technologies Pvt. Ltd.",
+    date: "Apr 2025 – 2026",
+    icon: Code2,
+    image:
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2874&auto=format&fit=crop",
+    description: [
+      "Built Flutter applications and software tailored to client requirements.",
+      "Managed and integrated APIs, including handling live Razorpay payment integration.",
+    ],
+    color: "#141424",
+    rotation: "rotate-0",
+  },
+  {
     id: "godrej",
-    title: "Data Analytics Intern",
+    title: "Data Analyst",
     company: "Godrej Industries Ltd.",
     location: "Mumbai, India",
-    date: "Jan 2025 – Mar 2025",
+    date: "Sep 2024 – 2025",
     icon: BarChart3,
     image:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2940&auto=format&fit=crop",
     description: [
-      "Analysed large-scale sales and supply-chain datasets using Python (Pandas, NumPy) and SQL to surface actionable business insights.",
-      "Built interactive Power BI dashboards tracking KPIs — revenue, inventory turnover, and regional sales — for senior stakeholders.",
-      "Automated ETL pipelines to reduce manual data-cleaning effort by ~40%, improving reporting cycle time.",
+      "Analyzed large-scale sales and supply-chain records using Python (Pandas, NumPy) and SQL, surfacing insights that guided 3 strategic decisions for senior leadership.",
+      "Developed 5+ Power BI dashboards monitoring revenue, inventory turnover and regional sales, reducing stakeholder reporting time by 30%.",
+      "Built and scheduled ETL workflows that eliminated ~40% of manual data-cleaning work, shortening the monthly reporting cycle from 5 days to 3.",
     ],
     color: "#0a0a14",
     rotation: "rotate-2",
@@ -33,48 +48,15 @@ const internships = [
     title: "Machine Learning Intern",
     company: "Pratinik Infotech",
     location: "Work From Home",
-    date: "2025",
+    date: "6 Months",
     icon: Brain,
     image: "/images/pratinik-ml.png",
     description: [
-      "Developed and fine-tuned Machine Learning models for predictive analysis and pattern recognition using Python and PyTorch.",
-      "Engineered automated data preprocessing pipelines, feature selection methods, and model evaluation benchmarks.",
-      "Collaborated remotely with senior tech leads to integrate ML inference endpoints into scalable applications.",
+      "Developed and evaluated machine learning models using Python, Scikit-learn and data preprocessing techniques to solve real-world problems.",
+      "Collaborated with the team to analyze datasets, optimize model performance and document technical outcomes.",
     ],
     color: "#0f0f1b",
     rotation: "rotate-1",
-  },
-  {
-    id: "ai-virtual",
-    title: "AI and Data Skilled Intern",
-    company: "Virtual Internship",
-    location: "Mumbai, India",
-    date: "Virtual Internship",
-    icon: Brain,
-    image:
-      "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2832&auto=format&fit=crop",
-    description: [
-      "Implemented ML algorithms (Linear/Logistic Regression, Decision Trees); performed data cleaning and preprocessing.",
-      "Developed Python scripts for automated data handling and pipeline execution.",
-    ],
-    color: "#0f0f1b",
-    rotation: "-rotate-2",
-  },
-  {
-    id: "labmentix",
-    title: "Software Engineer Intern",
-    company: "Labmentix Private Limited",
-    location: "Remote",
-    date: "Feb 2026 – Apr 2026",
-    icon: Code2,
-    image:
-      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2874&auto=format&fit=crop",
-    description: [
-      "Developed and maintained software applications by implementing scalable features, debugging code, and optimizing performance.",
-      "Collaborated in Agile teams using Git and modern development practices to deliver high-quality solutions.",
-    ],
-    color: "#141424",
-    rotation: "rotate-0",
   },
 ];
 
@@ -150,10 +132,12 @@ export const Internships = () => {
                               <Calendar className="w-3.5 h-3.5 text-amber-500" />
                               <span className="text-[10px] font-bold uppercase tracking-widest text-white/70">{item.date}</span>
                             </div>
-                            <div className="flex items-center gap-2 bg-white/5 px-3 py-1.5 rounded-lg border border-white/10">
-                              <MapPin className="w-3.5 h-3.5 text-[#9cc7ff]" />
-                              <span className="text-[10px] font-bold uppercase tracking-widest text-white/70">{item.location}</span>
-                            </div>
+                            {item.location && (
+                              <div className="flex items-center gap-2 bg-white/5 px-3 py-1.5 rounded-lg border border-white/10">
+                                <MapPin className="w-3.5 h-3.5 text-[#9cc7ff]" />
+                                <span className="text-[10px] font-bold uppercase tracking-widest text-white/70">{item.location}</span>
+                              </div>
+                            )}
                           </div>
 
                           {/* Image */}
