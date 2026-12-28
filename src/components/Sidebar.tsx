@@ -38,7 +38,7 @@ const navApps = [
   },
   { 
     id: "internships", 
-    name: "Internships", 
+    name: "Experience", 
     href: "#internships",
     icon: (
       <div className="w-full h-full rounded-full bg-white/10 flex items-center justify-center transition-all duration-300 group-hover:bg-white/20">

@@ -95,7 +95,7 @@ export const Internships = () => {
             whileInView={{ opacity: 1, y: 0 }}
             className="font-combat text-4xl md:text-6xl text-white uppercase tracking-tight mb-6 text-glow-white"
           >
-            Internships
+            Experience
           </motion.h2>
           <div className="w-24 h-1 bg-[#001f3f] rounded-full shadow-[0_0_24px_rgba(0,31,63,0.9)]" />
         </div>
